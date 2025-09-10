@@ -1,0 +1,14 @@
+C:\Users\ostap\source\repos\Пар. обч\лаб2\bin\Debug\net9.0\лаб2.exe
+C:\Users\ostap\source\repos\Пар. обч\лаб2\bin\Debug\net9.0\лаб2.deps.json
+C:\Users\ostap\source\repos\Пар. обч\лаб2\bin\Debug\net9.0\лаб2.runtimeconfig.json
+C:\Users\ostap\source\repos\Пар. обч\лаб2\bin\Debug\net9.0\лаб2.dll
+C:\Users\ostap\source\repos\Пар. обч\лаб2\bin\Debug\net9.0\лаб2.pdb
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.AssemblyInfoInputs.cache
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.AssemblyInfo.cs
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.csproj.CoreCompileInputs.cache
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.dll
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\refint\лаб2.dll
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.pdb
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.genruntimeconfig.cache
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\ref\лаб2.dll

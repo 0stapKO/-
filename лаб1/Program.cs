@@ -11,8 +11,8 @@
                 throw new ArgumentException("Matrices must have the same dimensions");
             }
             int[,] result = new int[rows, cols];
-
             var stopwatch = System.Diagnostics.Stopwatch.StartNew();
+
             for (int i = 0; i < rows; i++)
             {
                 for (int j = 0; j < cols; j++)
@@ -33,8 +33,8 @@
                 throw new ArgumentException("Matrices must have the same dimensions");
             }
             int[,] result = new int[rows, cols];
-
             var stopwatch = System.Diagnostics.Stopwatch.StartNew();
+
             for (int i = 0; i < rows; i++)
             {
                 for (int j = 0; j < cols; j++)
@@ -60,10 +60,10 @@
             int rowsPerThreadMin = rows / threadCount;
             int rowsPerThreadMax = rowsPerThreadMin + 1;
             int threadsWithMax = rows % threadCount;
+            var stopwatch = System.Diagnostics.Stopwatch.StartNew();
 
             int rowsPerThread = rowsPerThreadMax;
             int endRow = 0;
-            var stopwatch = System.Diagnostics.Stopwatch.StartNew();
             for (int t = 0; t < threadCount; t++)
             {
                 if (t >= threadsWithMax) rowsPerThread = rowsPerThreadMin;
@@ -168,8 +168,8 @@
 
         static void Main()
         {
-            int n = 10000;
-            int m = 10000;
+            int n = 10;
+            int m = 10;
             int threadNumber = 3;
             int[,] array1 = generateMatrix(n, m);
             int[,] array2 = generateMatrix(n, m);

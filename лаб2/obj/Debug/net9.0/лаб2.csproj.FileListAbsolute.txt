@@ -12,3 +12,4 @@ C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\refint\ла�
 C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.pdb
 C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.genruntimeconfig.cache
 C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\ref\лаб2.dll
+C:\Users\ostap\source\repos\Пар. обч\лаб2\obj\Debug\net9.0\лаб2.sourcelink.json

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ostap\\source\\repos\\Пар. обч\\Пар. обч\\лаб1.csproj",
+      "projectUniqueName": "C:\\Users\\ostap\\source\\repos\\Пар. обч\\лаб1\\лаб1.csproj",
       "projectName": "лаб1",
-      "projectPath": "C:\\Users\\ostap\\source\\repos\\Пар. обч\\Пар. обч\\лаб1.csproj",
+      "projectPath": "C:\\Users\\ostap\\source\\repos\\Пар. обч\\лаб1\\лаб1.csproj",
       "packagesPath": "C:\\Users\\ostap\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ostap\\source\\repos\\Пар. обч\\Пар. обч\\obj\\",
+      "outputPath": "C:\\Users\\ostap\\source\\repos\\Пар. обч\\лаб1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,0 +1,129 @@
+﻿<Window x:Class="ThreeCylinders.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Three Cylinders" 
+        Height="750" 
+        Width="550"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanMinimize">
+
+    <Window.Resources>
+        <Style x:Key="CylinderStyle" TargetType="StackPanel">
+            <Setter Property="Width" Value="130"/>
+            <Setter Property="Height" Value="350"/>
+            <Setter Property="Background" Value="LightGray"/>
+            <Setter Property="Margin" Value="10,5,10,5"/>
+        </Style>
+
+        <Style x:Key="CylinderTitleStyle" TargetType="Label">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,10"/>
+        </Style>
+
+        <Style x:Key="ButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="90"/>
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="Margin" Value="10,5"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+
+        <Style x:Key="StatusStyle" TargetType="Label">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="Foreground" Value="DarkBlue"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Row="0" 
+               Content="Візуалізація роботи трьох потоків" 
+               HorizontalAlignment="Center"
+               FontSize="18" 
+               FontWeight="Bold" 
+               Margin="10"
+               Foreground="DarkSlateGray"/>
+
+        <Grid Grid.Row="1" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" HorizontalAlignment="Center">
+                <Label x:Name="Label1" 
+                       Content="Потік 1" 
+                       Style="{StaticResource CylinderTitleStyle}"/>
+                <Border BorderBrush="Black" BorderThickness="2" CornerRadius="5">
+                    <StackPanel x:Name="Cylinder1" 
+                                Style="{StaticResource CylinderStyle}">
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" HorizontalAlignment="Center">
+                <Label x:Name="Label2" 
+                       Content="Потік 2" 
+                       Style="{StaticResource CylinderTitleStyle}"/>
+                <Border BorderBrush="Black" BorderThickness="2" CornerRadius="5">
+                    <StackPanel x:Name="Cylinder2" 
+                                Style="{StaticResource CylinderStyle}">
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <StackPanel Grid.Column="2" HorizontalAlignment="Center">
+                <Label x:Name="Label3" 
+                       Content="Потік 3" 
+                       Style="{StaticResource CylinderTitleStyle}"/>
+                <Border BorderBrush="Black" BorderThickness="2" CornerRadius="5">
+                    <StackPanel x:Name="Cylinder3" 
+                                Style="{StaticResource CylinderStyle}">
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="2" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Center" 
+                    Margin="10">
+            <Border Background="Blue" Width="20" Height="15" Margin="5,0"/>
+            <Label Content="Працює" FontSize="12" Margin="0,0,15,0"/>
+            <Border Background="Red" Width="20" Height="15" Margin="5,0"/>
+            <Label Content="Простоює" FontSize="12"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Margin="15">
+            <Label x:Name="StatusLabel" 
+                   Content="Натисніть Start для початку симуляції" 
+                   Style="{StaticResource StatusStyle}"/>
+
+            <StackPanel Orientation="Horizontal" 
+                        HorizontalAlignment="Center" 
+                        Margin="10">
+                <Button x:Name="StartButton" 
+                        Content="Start" 
+                        Style="{StaticResource ButtonStyle}"
+                        Click="StartButton_Click"
+                        Background="LightGreen"/>
+                <Button x:Name="ExitButton" 
+                        Content="Exit" 
+                        Style="{StaticResource ButtonStyle}"
+                        Click="ExitButton_Click"
+                        Background="LightCoral"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
